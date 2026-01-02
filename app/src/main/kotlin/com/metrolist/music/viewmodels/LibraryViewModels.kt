@@ -132,6 +132,8 @@ constructor(
                 when (filter) {
                     ArtistFilter.LIBRARY -> database.artists(sortType, descending)
                     ArtistFilter.LIKED -> database.artistsBookmarked(sortType, descending)
+                    ArtistFilter.LOCAL -> database.artistsBookmarked(sortType, descending).map { list -> list.filter { it.artist.isLocal } }
+                    ArtistFilter.REMOTE -> database.artistsBookmarked(sortType, descending).map { list -> list.filter { !it.artist.isLocal } }
                 }
             }.stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
 

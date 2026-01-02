@@ -109,6 +109,8 @@ fun LibraryArtistsScreen(
                 chips =
                 listOf(
                     ArtistFilter.LIKED to stringResource(R.string.filter_liked),
+                    ArtistFilter.LOCAL to stringResource(R.string.filter_local),
+                    ArtistFilter.REMOTE to stringResource(R.string.filter_remote),
                     ArtistFilter.LIBRARY to stringResource(R.string.filter_library)
                 ),
                 currentValue = filter,

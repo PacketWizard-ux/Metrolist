@@ -167,7 +167,9 @@ enum class SongFilter {
 
 enum class ArtistFilter {
     LIBRARY,
-    LIKED
+    LIKED,
+    LOCAL,
+    REMOTE
 }
 
 enum class AlbumFilter {
